@@ -137,18 +137,7 @@ gained_summary <- top3 %>%
   ) %>%
   mutate(measure = "Mean positions gained")
 
-stops_summary <- top3 %>%
-  group_by(sprint) %>%
-  summarise(
-    n = sum(!is.na(n_stops)),
-    mean = mean(n_stops, na.rm = TRUE),
-    sd = sd(n_stops, na.rm = TRUE)
-  ) %>%
-  mutate(measure = "Mean pit stops")  
 
-fig2_data <- bind_rows(gained_summary, stops_summary)
-
-fig2_data
 
 ## The fist intento of a Linear regretion
 
@@ -170,6 +159,28 @@ ggplot(top3, aes(x = sprint, y = positions_gained)) +
     x = "Sprint Weekend",
     y = "Positions gained (grid − finish)"
   ) 
+
+## Scatter plot
+## John, here i had a lot of problem of visualization with the dots
+##The looked like a grid, overlaped
+## with this geom_jitter(width = 0.2, height = 0.2, alpha = 0.6) +
+##I jus moved out to the everlaped :D
+
+scatter_grid <- ggplot(top3, aes(x = grid, y = positions_gained, color = sprint)) +
+  geom_jitter(width = 0.2, height = 0.2, alpha = 0.6) +
+  geom_smooth(method = "lm", se = TRUE) +
+  scale_color_manual(values = c("No" = "#6B6B75", "Yes" = "#D7261E")) +
+  labs(
+    title = "Starting further back means more positions gained, with or without a Sprint",
+    x = "Starting grid position",
+    y = "Positions gained (grid − finish)",
+    color = "Sprint weekend"
+  ) +
+  theme_minimal()
+
+scatter_grid
+
+ggsave("scatter_grid.pdf", scatter_grid, width = 7.5, height = 5)
 
 ## About the tires 
 ## tire data for China
@@ -240,6 +251,19 @@ top3 <- top3 %>%
   left_join(stops, by = c("round", "driver_id"))
 
 count(top3, is.na(n_stops))
+
+stops_summary <- top3 %>%
+  group_by(sprint) %>%
+  summarise(
+    n = sum(!is.na(n_stops)),
+    mean = mean(n_stops, na.rm = TRUE),
+    sd = sd(n_stops, na.rm = TRUE)
+  ) %>%
+  mutate(measure = "Mean pit stops")  
+
+fig2_data <- bind_rows(gained_summary, stops_summary)
+
+fig2_data
 
 ## Descriptive table: pit stops with and without Sprint
 
