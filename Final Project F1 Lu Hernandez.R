@@ -147,6 +147,8 @@ summary(model1)
 model2 <- lm(positions_gained ~ sprint + grid + constructor_id, data = top3)
 summary(model2)
 
+summary(model2)$r.squared
+summary(model2)$adj.r.squared
 
 confint(model2)
 
