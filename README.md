@@ -45,11 +45,11 @@ The poster follows the INFO 610 guidelines for the final research poster:
 
 Casanova, S., & Bulsink, P. (2025). *f1dataR: Access Formula 1 data* (Version 2.0.1) [R package]. https://CRAN.R-project.org/package=f1dataR
 
-Formula One Management. (2025). *F1 Live Timing* [Data set]. https://livetiming.formula1.com
-
 Jolpica. (n.d.). *Jolpica-F1 API* [Computer software]. GitHub. https://github.com/jolpica/jolpica-f1
 
-Muehlbauer, T. (2010). Relationship between starting and finishing position in Formula One car races. *International Journal of Performance Analysis in Sport, 10*(2), 98–102. https://doi.org/10.1080/24748668.2010.11868505
+macrovector. (n.d.). *Tires realistic set* [Vector illustration]. Magnific. https://www.magnific.com/free-vector/tires-realistic-set_26763454.htm
+
+R Core Team. (2026). *R: A language and environment for statistical computing* (Version 4.6.1) [Computer software]. R Foundation for Statistical Computing. https://www.R-project.org/
 
 theOehrly. (n.d.). *FastF1* [Computer software]. GitHub. https://github.com/theOehrly/Fast-F1
 
