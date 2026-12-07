@@ -35,7 +35,6 @@ The poster follows the INFO 610 guidelines for the final research poster:
 |---|---|
 | `Final Project F1 Lu Hernandez.R` | Full analysis: data download, cleaning, descriptive statistics, models |
 | `Lu_Hernandez_poster_intro_601.pdf` | Final poster, 42 × 28 in |
-| `poster.ai` | Poster source file (Adobe Illustrator), text converted to vectors |
 | `poster copia sin vectorizar.ai` | Poster source file with editable text |
 | `Rplot01.pdf` | Boxplot of positions gained, with and without the Sprint, exported from R |
 | `Rplot02.pdf` | Scatter plot of starting grid position vs positions gained, with a linear fit for each group, exported from R |
